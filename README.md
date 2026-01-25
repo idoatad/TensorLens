@@ -4,11 +4,11 @@ TensorLens reformulates entire transformer models as **single, input-dependent l
 
  This repo contains tools to extract these tensors and compute input-to-output relevance scores for both language and vision transformers.
 
-<p align="center">
-  <img src="assets/teaser.png" width="600"/>
-</p>
-
 📄 **Paper:** [Coming soon]() <!-- TODO: Add paper link -->
+
+<p align="center">
+  <img src="TensorLens.png" width="600"/>
+</p>
 
 ## Setup
 
