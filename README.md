@@ -1,7 +1,5 @@
 # TensorLens: End-to-End Transformer Analysis via High-Order Attention Tensors
 
-> Official PyTorch implementation for *TensorLens: End-to-End Transformer Analysis via High-Order Attention Tensors* [ACL 2026]
-
 TensorLens reformulates entire transformer models as **single, input-dependent linear operators** expressed through high-order attention tensors. Unlike prior methods that analyze individual attention heads or layers, our tensor jointly encodes attention, FFNs, activations, normalizations, and residual connections—providing a theoretically grounded and complete linear representation of the model's computation.
 
  This repo contains tools to extract these tensors and compute input-to-output relevance scores for both language and vision transformers.
